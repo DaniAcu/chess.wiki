@@ -1,3 +1,4 @@
 Welcome to the chess wiki!
 
-Episode 1: Discussions
+- [Models](https://github.com/DaniAcu/chess/wiki/Models)
+- [User cases]()
