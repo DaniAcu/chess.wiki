@@ -30,8 +30,7 @@ C3|C4 (White pawn from startingp position one forward)
 Registramos los sustantivos usados para poder modelarlo usando OOP
 
 * Game
-* Player 1
-* Player 2
+* Player
 * Board
 * Cell
 * Piece
